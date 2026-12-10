@@ -1,0 +1,52 @@
+=page 2|Series and parallel|One road or two?|short=Series, parallel|src=s1
+==sp|Adding resistors up|2
+@story The toll road
+Two toll booths **one after the other**: everybody stops twice, so it's slower. Two booths **side by side**: the queue splits, so it's faster than either one alone.
+@formula Combining two resistors
+$$\text{Series: }R=R_1+R_2\qquad \text{Parallel: }R=\frac{R_1R_2}{R_1+R_2}$$
+@tip A five-second check
+In series, the answer must be **bigger than the biggest**. In parallel, it must be **smaller than the smallest**.
+@slip The handout's example is wrong
+It says 6 Ω and 3 Ω in parallel give 9 Ω. That's the *series* answer. In parallel it's $\dfrac{6\times3}{6+3}=2$ Ω, which passes the check: smaller than 3.
+??+ Q3 @2 | A 2 Ω resistor is in series with (6 Ω in parallel with 3 Ω), across 12 V. Find the total current, and the current in the 3 Ω.
+? How much leaves the battery, then how much of it takes the 3 Ω road.
+> Shrink the two side-by-side resistors into one first.
+& ohm, kcl
+@@ckt
+V 0,2 0,0 12 V {l}
+R 0,0 2,0 2 Ω
+R 2,0 2,2 6 Ω
+W 2,0 3.6,0
+R 3.6,0 3.6,2 3 Ω
+W 3.6,2 0,2
+- The 6 Ω and 3 Ω in parallel: $\dfrac{6\times3}{6+3}=2$ Ω
+- That's in series with the other 2 Ω: $2+2=4$ Ω
+- Total current: $I=\dfrac{12}4=3$ A
+- The pair has $3\times2=6$ V across it.
+- So the 3 Ω carries $\dfrac63=2$ A
+= Total **3 A**, of which **2 A** goes through the 3 Ω
+# The 6 Ω gets $6\div6=1$ A, and $2+1=3$ A. Nothing is lost.
+
+==vdiv|Sharing out the voltage|2
+@story Sharing a pizza
+Two resistors in series share the battery's voltage. The bigger one gets the bigger slice, in exact proportion.
+@formula Voltage divider
+$$V_2=V\times\frac{R_2}{R_1+R_2}$$
+The one you want goes on top.
+??+ Q4 @2 | 9 V across 1 kΩ and 2 kΩ in series. Find the voltage across the 2 kΩ.
+& series
+@@ckt
+V 0,2.4 0,0 9 V {l}
+W 0,0 2,0
+R 2,0 2,1.2 1 kΩ
+R 2,1.2 2,2.4 2 kΩ
+W 2,2.4 0,2.4
+- $V_2=9\times\dfrac{2}{1+2}=9\times\dfrac23=6$
+= **6 V**
+# The 1 kΩ gets the other 3 V, and $6+3=9$.
+?? Work backwards | You have 12 V and need 4 V. One resistor is 10 kΩ, and the 4 V is taken across the other. How big is it?
+> Use the shares: one part gets 4 V, the other gets 8 V.
+- Twice the voltage means twice the resistance.
+- So the 10 kΩ gets 8 V, and the other must be half as big.
+= **5 kΩ**
+# $12\times\dfrac5{15}=4$ V. Correct.

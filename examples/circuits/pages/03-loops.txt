@@ -1,0 +1,32 @@
+=page 3|Two loops at once|When there are two batteries and nothing is simply in series or parallel.|short=Two loops|src=s1
+==mesh|Mesh: one current for each loop|3
+@story Two roundabouts sharing a wall
+Cars go round the left roundabout, and others round the right one. They share one stretch of road in the middle, driving in **opposite directions** on it. What really flows there is the difference.
+@need
+ohm, kvl, kcl
+@recipe Solving any two loops
+Draw a clockwise current in each loop: $I_1$ on the left, $I_2$ on the right.
+Walk round each loop. Batteries on one side, resistors on the other.
+In the shared resistor, use your own current **minus** your neighbour's.
+Solve the two equations.
+??+ Q5 @3 | Find the current in the middle resistor.
+? The shared resistor carries $I_1-I_2$.
+> Two loops, so two equations.
+@@ckt
+V 0,2 0,0 10 V {l}
+R 0,0 2.2,0 2 Ω
+R 2.2,0 2.2,2 4 Ω
+R 2.2,0 4.4,0 4 Ω
+V 4.4,2 4.4,0 4 V
+W 0,2 4.4,2
+M 1.1,1 I~1
+M 3.3,1 I~2
+- Left loop: the 10 V battery pushes, the 2 Ω and the middle 4 Ω resist. $$10=2I_1+4(I_1-I_2)$$
+- Tidy it up: $6I_1-4I_2=10$
+- Right loop: here we go through the 4 V battery from $+$ to $-$, so it pushes back. $$4I_2+4(I_2-I_1)+4=0$$
+- Tidy it up: $8I_2-4I_1=-4$, so $I_2=\dfrac{I_1-1}2$
+- Put that into the first one: $6I_1-2(I_1-1)=10$, so $4I_1=8$ and $I_1=2$ A
+- Then $I_2=\dfrac{2-1}2=0.5$ A
+- The middle one: $I_1-I_2=2-0.5=1.5$ A, flowing down.
+= **1.5 A**, downwards
+# The middle resistor has $1.5\times4=6$ V. The left side gives $10-2(2)=6$ V. The right side gives $4+4(0.5)=6$ V. All three agree.

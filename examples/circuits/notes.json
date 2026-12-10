@@ -1,0 +1,11 @@
+{
+  "title": "Electric circuits",
+  "subtitle": "A three-page class handout, turned into something you can learn from.",
+  "brand": "Circuit notes",
+  "mode": "notes",
+  "file": "circuits",
+  "sources": {
+    "s1": { "name": "handout.pdf", "unit": "page", "from": "handout.pdf" }
+  },
+  "autolink": { "Ohm's law": "ohm", "in series": "series", "in parallel": "par", "KCL": "kcl", "KVL": "kvl" }
+}

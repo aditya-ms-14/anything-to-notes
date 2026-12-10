@@ -1,0 +1,54 @@
+=page 1|Ohm's law and power|Push, flow and squeeze.|short=Ohm's law|src=s1
+==ohmlaw|Ohm's law: push, flow and squeeze|1
+@story The garden hose
+Water in a hose. Open the tap wider and more comes out. Pinch the hose and less comes out. Electricity does the same thing.
+@map
+How hard the tap pushes || **voltage** $V$, in volts (V)
+How much water flows || **current** $I$, in amperes (A)
+How hard you pinch || **resistance** $R$, in ohms (Ω)
+@formula Ohm's law
+$$V=IR\qquad I=\frac VR\qquad R=\frac VI$$
+@try Try it with easy numbers
+A 6 V battery and a 2 Ω bulb.
+- You know the push and the pinch, and want the flow: $I=\dfrac VR$
+- $I=\dfrac62=3$ A
+@widget ohm
+@trap Two ways to lose a mark
+kΩ means a thousand ohms, so 2 kΩ is 2000. And mA means a thousandth of an amp, so 5 mA is 0.005.
+??+ Q1 @1 | A 12 V battery is connected to a 4 Ω bulb. Find the current and the power.
+? Two answers: how much flows, then how fast energy is used.
+> You have $V$ and $R$, so find $I$ first.
+& power
+@@ckt
+V 0,2 0,0 12 V {l}
+W 0,0 2.2,0
+R 2.2,0 2.2,2 4 Ω
+W 2.2,2 0,2
+- Current: $I=\dfrac VR=\dfrac{12}4=3$ A
+- Power: $P=VI=12\times3=36$ W
+= $I=3$ A and $P=36$ W
+# The other formula agrees: $I^2R=3^2\times4=36$ W.
+?? Find the resistance | A torch runs on 3 V and draws 0.2 A. What's its resistance?
+- $R=\dfrac VI=\dfrac3{0.2}=15$
+= **15 Ω**
+
+==energy|Power and energy: speed and distance|1
+@story A tap and a bucket
+**Power** is how fast the tap runs. **Energy** is how much water ends up in the bucket. A slow tap left on all night can fill more than a fast one left on for a second.
+@formula Power and energy
+$$P=VI=I^2R\qquad W=P\times t$$
+Time is in seconds for an answer in joules (J), or hours for an answer in watt-hours (Wh).
+??+ Q2 @1 | A charger gives 5 V at 2 A. How much energy does it deliver in 3 hours?
+? Energy, so: how fast, times how long.
+& power
+- Power: $P=5\times2=10$ W
+- In watt-hours: $10\times3=30$ Wh
+- In joules: 3 hours is $3\times3600=10{,}800$ s, so $W=10\times10{,}800=108{,}000$ J
+= **30 Wh**, which is the same as **108 kJ**
+?? The electricity bill | A 2000 W heater runs 3 hours a day for 30 days, at ₹8 for each kWh. What does it cost?
+? kWh means kilowatt-hours: thousands of watts, times hours.
+- 2000 W is 2 kW.
+- Hours: $3\times30=90$
+- Energy: $2\times90=180$ kWh
+- Cost: $180\times8=1440$
+= **₹1440**

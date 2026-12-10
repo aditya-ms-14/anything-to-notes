@@ -1,0 +1,20 @@
+=page 0|The basics|Forgot one? It pops up wherever you need it.|short=Basics
+==basics|Six small things everything else uses
+@f ohm|Ohm's law
+Current is push divided by squeeze: $I=\dfrac VR$. Turned around, $V=IR$ and $R=\dfrac VI$.
+eg: 12 V across 4 Ω gives $12\div4=3$ A.
+@f power|Power
+How fast energy is used: $P=VI$, in watts (W).
+eg: 5 V at 2 A is 10 W.
+@f series|In series
+One after another, like people in a queue. **Just add:** $R=R_1+R_2$. The same current goes through both.
+eg: 1 kΩ and 2 kΩ make 3 kΩ.
+@f par|In parallel
+Side by side, like two checkouts. $R=\dfrac{R_1R_2}{R_1+R_2}$. The answer is always **smaller than the smallest one**.
+eg: 6 Ω and 3 Ω make $\dfrac{18}{9}=2$ Ω.
+@f kcl|KCL: currents at a junction
+What flows in must flow out. Cars at a crossroads don't vanish.
+eg: 3 A comes in and 1 A leaves one way, so 2 A leaves the other way.
+@f kvl|KVL: voltages round a loop
+Walk round any loop back to where you began. The ups and downs cancel. If you climb a hill and end up back home, you came down as much as you went up.
+eg: a 10 V battery and two resistors. If one takes 4 V, the other must take 6 V.
