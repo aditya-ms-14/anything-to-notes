@@ -391,7 +391,8 @@ const jcfg = { key, title: TITLE, doneWord: L.done, cheers: cfg.cheers || ['Done
 const safe = x => JSON.stringify(x).replace(/</g, '\\u003c');
 const wfile = path.join(DIR, 'widgets.js');
 const js = read(SKILL, 'assets', 'app.js').replace('__MACROS__', () => safe(MAC)).replace('__CFG__', () => safe(jcfg)).replace('/*WIDGETS*/', () => fs.existsSync(wfile) ? read(wfile) : '').replace(/<\/script/gi, '<\\/script');
-const css = read(SKILL, 'assets', 'style.css') + (cfg.colors ? `\n:root{${Object.entries(cfg.colors).map(([k, v]) => `${k.startsWith('--') ? k : '--' + k}:${v}`).join(';')}}` : '');
+const css = read(SKILL, 'assets', 'style.css') + (cfg.colors ? `\n:root{${Object.entries(cfg.colors).map(([k, v]) => `${k.startsWith('--') ? k : '--' + k}:${v}`).join(';')}}` : '')
+  + (fs.existsSync(path.join(DIR, 'style.css')) ? '\n' + read(DIR, 'style.css') : '');
 const ic = { find: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>', zap: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>', moon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>' };
 const tabs = pages.map(M => `<a href="#${M.id}"${M.n ? ` data-c="${colour(M)}"` : ''}>${M.n ? `<b>${M.n}</b> ` : ''}${esc(M.short)}</a>`).join('');
 const html = `<!DOCTYPE html>

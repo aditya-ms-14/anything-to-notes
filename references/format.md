@@ -36,6 +36,7 @@ The readers start this file and fill in `sources`. Add the rest.
 }
 ```
 
+- `colors` changes the base colours. For a whole new colour scheme, including each module's own accent (`[data-c="1"]` to `[data-c="5"]`), put a `style.css` in the notes folder: it is added after the built-in styles.
 - `mode`: `notes`, `youtube` or `codebase`. It sets the wording on the page.
 - `unit`: the word before each number, such as Module, Chapter, Video, Part.
 - `chat` (optional): two people who banter. First speaker on the left.
